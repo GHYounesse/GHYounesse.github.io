@@ -58,7 +58,6 @@ export const en: Content = {
     prev: "Previous project",
     next: "Next project",
     items: [
-      
       {
         id: "baskit",
         name: "Baskit",

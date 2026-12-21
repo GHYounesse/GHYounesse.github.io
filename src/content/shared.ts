@@ -119,7 +119,7 @@ export const projectMeta: Record<string, ProjectMeta> = {
     logo: true,
     href: "https://github.com/GHYounesse/inkwell-blog",
     liveUrl: "https://inkwell.younesghalloum.dev",
-    stack: ["Django","React", "TypeScript", "Tailwind CSS", "Docker"],
+    stack: ["Django", "React", "TypeScript", "Tailwind CSS", "Docker"],
   },
   shopsense: {
     href: "https://github.com/GHYounesse/shopsense",

@@ -58,7 +58,6 @@ export const fr: Content = {
     prev: "Projet précédent",
     next: "Projet suivant",
     items: [
-      
       {
         id: "baskit",
         name: "Baskit",
@@ -84,7 +83,7 @@ export const fr: Content = {
         name: "LeakSight",
         desc: "Plateforme de cybersécurité réalisée pendant mon stage chez Hisneo : un backend FastAPI qui analyse une IP, un site ou un fichier en croisant 4 services (VirusTotal, AbuseIPDB…), avec un tableau de bord Angular, des alertes sonores et des mises à jour en temps réel.",
       },
-      
+
       {
         id: "shopsense",
         name: "ShopSense",
