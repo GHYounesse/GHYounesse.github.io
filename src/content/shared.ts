@@ -2,6 +2,8 @@ import type { ImageMetadata } from "astro";
 import leaksight from "../assets/leaksight.png";
 import bugtracker from "../assets/bugtracker.png";
 import baskit from "../assets/baskit.png";
+import hubly from "../assets/hubly.png";
+import inkwell from "../assets/inkwell.png";
 
 /** Language-independent data. Text that needs translating lives in en.ts / fr.ts. */
 
@@ -72,6 +74,8 @@ export type SkillId = (typeof skillGroups)[number]["id"];
 interface ProjectMeta {
   /** Screenshot. Leave undefined to render a typographic placeholder tile instead. */
   image?: ImageMetadata;
+  /** Set when `image` is a square logo rather than a screenshot: it is shown whole, not cropped to fill. */
+  logo?: boolean;
   /** Source code (GitHub). */
   href: string;
   /** Hosted version. Leave undefined while a project is not deployed: its button renders disabled. */
@@ -82,25 +86,40 @@ interface ProjectMeta {
 // TODO(repo links): Hubly, Mentora, ShopSense, ledgerline and Baskit point at the GitHub profile
 // until their repository URLs are added here.
 export const projectMeta: Record<string, ProjectMeta> = {
-  leaksight: {
-    image: leaksight,
-    href: "https://github.com/GHYounesse/LeakSight-Backend",
-    stack: ["FastAPI", "MongoDB", "Redis", "Angular", "WebSocket", "Docker"],
-  },
   baskit: {
     image: baskit,
+    logo: true,
     href: "https://github.com/GHYounesse/baskit",
     liveUrl: "https://shop.younesghalloum.dev",
     stack: ["Laravel", "React", "Inertia.js", "Stripe"],
   },
-  hubly: {
-    href: "https://github.com/GHYounesse/Hubly",
-    stack: ["Symfony", "PostgreSQL", "Docker", "Tailwind"],
-  },
   bugtracker: {
     image: bugtracker,
+    logo: true,
     href: "https://github.com/GHYounesse/BugTracker",
+    liveUrl: "https://bugtracker.younesghalloum.dev",
     stack: ["Symfony", "PostgreSQL", "API Platform", "Docker"],
+  },
+  hubly: {
+    image: hubly,
+    logo: true,
+    href: "https://github.com/GHYounesse/Hubly",
+    liveUrl: "https://hubly.younesghalloum.dev",
+    stack: ["Symfony", "PostgreSQL", "Docker", "Tailwind"],
+  },
+  leaksight: {
+    image: leaksight,
+    logo: true,
+    href: "https://github.com/GHYounesse/LeakSight-Backend",
+    liveUrl: "https://leaksight.younesghalloum.dev",
+    stack: ["FastAPI", "MongoDB", "Redis", "Angular", "WebSocket", "Docker"],
+  },
+  inkwell: {
+    image: inkwell,
+    logo: true,
+    href: "https://github.com/GHYounesse/inkwell-blog",
+    liveUrl: "https://inkwell.younesghalloum.dev",
+    stack: ["Django","React", "TypeScript", "Tailwind CSS", "Docker"],
   },
   shopsense: {
     href: "https://github.com/GHYounesse/shopsense",

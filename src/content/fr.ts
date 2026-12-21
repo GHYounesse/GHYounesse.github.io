@@ -58,15 +58,16 @@ export const fr: Content = {
     prev: "Projet précédent",
     next: "Projet suivant",
     items: [
-      {
-        id: "leaksight",
-        name: "LeakSight",
-        desc: "Plateforme de cybersécurité réalisée pendant mon stage chez Hisneo : un backend FastAPI qui analyse une IP, un site ou un fichier en croisant 4 services (VirusTotal, AbuseIPDB…), avec un tableau de bord Angular, des alertes sonores et des mises à jour en temps réel.",
-      },
+      
       {
         id: "baskit",
         name: "Baskit",
         desc: "Application e-commerce full-stack : catalogue produits, paniers invités et utilisateurs, paiement Stripe (webhook, commandes sans doublon, stock verrouillé), historique des commandes et back-office à rôles.",
+      },
+      {
+        id: "bugtracker",
+        name: "Bug Tracker",
+        desc: "Suivi d'anomalies avec statuts, rôles par projet et backend API Platform, livré avec Docker et CI GitHub.",
       },
       {
         id: "hubly",
@@ -74,10 +75,16 @@ export const fr: Content = {
         desc: "Plateforme de gestion d'agence web : suivi des URL, SSL et hébergements, alertes e-mail et Slack, 2FA et API JWT.",
       },
       {
-        id: "bugtracker",
-        name: "Bug Tracker",
-        desc: "Suivi d'anomalies avec statuts, rôles par projet et backend API Platform, livré avec Docker et CI GitHub.",
+        id: "inkwell",
+        name: "Inkwell",
+        desc: "Plateforme de blog avec un front React et TypeScript stylé avec Tailwind CSS, conteneurisée avec Docker.",
       },
+      {
+        id: "leaksight",
+        name: "LeakSight",
+        desc: "Plateforme de cybersécurité réalisée pendant mon stage chez Hisneo : un backend FastAPI qui analyse une IP, un site ou un fichier en croisant 4 services (VirusTotal, AbuseIPDB…), avec un tableau de bord Angular, des alertes sonores et des mises à jour en temps réel.",
+      },
+      
       {
         id: "shopsense",
         name: "ShopSense",

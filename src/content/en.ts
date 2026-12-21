@@ -58,15 +58,16 @@ export const en: Content = {
     prev: "Previous project",
     next: "Next project",
     items: [
-      {
-        id: "leaksight",
-        name: "LeakSight",
-        desc: "Cybersecurity platform built during my internship at Hisneo: a FastAPI backend that analyses an IP, a website or a file by cross-checking 4 services (VirusTotal, AbuseIPDB…), with an Angular dashboard, sound alerts and real-time updates.",
-      },
+      
       {
         id: "baskit",
         name: "Baskit",
         desc: "Full-stack e-commerce app: product catalog, guest and user carts, Stripe checkout (webhook, duplicate-free orders, locked stock), order history and a role-based back office.",
+      },
+      {
+        id: "bugtracker",
+        name: "Bug Tracker",
+        desc: "Issue tracker with statuses, per-project roles and an API Platform backend, shipped with Docker and GitHub CI.",
       },
       {
         id: "hubly",
@@ -74,9 +75,14 @@ export const en: Content = {
         desc: "Web agency management platform: URL, SSL and hosting monitoring, email and Slack alerts, 2FA and a JWT API.",
       },
       {
-        id: "bugtracker",
-        name: "Bug Tracker",
-        desc: "Issue tracker with statuses, per-project roles and an API Platform backend, shipped with Docker and GitHub CI.",
+        id: "inkwell",
+        name: "Inkwell",
+        desc: "Blog platform with a React and TypeScript front end styled with Tailwind CSS, packaged with Docker.",
+      },
+      {
+        id: "leaksight",
+        name: "LeakSight",
+        desc: "Cybersecurity platform built during my internship at Hisneo: a FastAPI backend that analyses an IP, a website or a file by cross-checking 4 services (VirusTotal, AbuseIPDB…), with an Angular dashboard, sound alerts and real-time updates.",
       },
       {
         id: "shopsense",
