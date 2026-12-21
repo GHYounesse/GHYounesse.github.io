@@ -12,6 +12,17 @@ html.js.slides body {
 }
 
 /* The WebGL background lives in one fixed layer behind every slide (slideshow.ts moves the canvases here). */
+/* What shows when WebGL is unavailable (or before the shader fades in): the same gradient the hero uses in the
+   scrolling layout. The root paints it (it is exactly one screen tall and never scrolls here, so no fixed attachment
+   is needed), which takes no JavaScript; body gives up its solid colour to let it through. */
+html.js.slides {
+    background:
+        radial-gradient(60% 60% at 75% 30%, color-mix(in srgb, var(--color-primary) 35%, transparent), transparent 70%),
+        radial-gradient(50% 50% at 20% 80%, rgba(74, 63, 214, 0.35), transparent 70%),
+        var(--hero-bg);
+}
+html.js.slides body { background: none; }
+
 html.js.slides .stage-bg {
     position: fixed;
     inset: 0;
