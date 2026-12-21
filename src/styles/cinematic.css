@@ -250,6 +250,8 @@ html[data-design="cinematic"] .project-card:hover .mockup {
     scale: 1.03;
     box-shadow: 0 34px 70px -28px rgba(0, 0, 0, 0.8);
 }
+/* Logos stay put on hover: no zoom. */
+html[data-design="cinematic"] .project-card:hover .mockup-logo { scale: 1; }
 /* Glare: a soft highlight that follows the cursor across the tilted screenshot (--gx/--gy). */
 html[data-design="cinematic"] .mockup::after {
     content: "";

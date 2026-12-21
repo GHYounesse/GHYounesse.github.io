@@ -427,6 +427,21 @@ html[data-theme="dark"] .icon-moon { display: none; }
 }
 .mockup img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
 
+/* Square logo instead of a screenshot: shown whole and centred on a soft panel, never cropped or stretched. */
+.mockup-logo {
+    display: grid;
+    place-items: center;
+    background:
+        radial-gradient(70% 90% at 50% 50%, color-mix(in srgb, var(--color-primary) 16%, var(--field-bg)), var(--field-bg) 75%);
+}
+.mockup-logo img {
+    width: auto;
+    height: auto;
+    max-width: 55%;
+    max-height: 70%;
+    object-fit: contain;
+}
+
 /* Placeholder tile for projects without a screenshot */
 .mockup-ph {
     position: relative;

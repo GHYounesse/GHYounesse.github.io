@@ -52,7 +52,7 @@ if (slides) {
   }
 
   // Project screenshots: each one opens up from a framed crop as its card scrolls into view.
-  document.querySelectorAll<HTMLElement>(".project-card .mockup > img").forEach((img) => {
+  document.querySelectorAll<HTMLElement>(".project-card .mockup:not(.mockup-logo) > img").forEach((img) => {
     gsap.fromTo(
       img,
       { scale: 1.2, clipPath: "inset(14% 10% 14% 10% round 16px)" },

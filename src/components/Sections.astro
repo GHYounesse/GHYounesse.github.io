@@ -61,7 +61,7 @@ const icons: Record<SkillId, string> = {
       return (
         <article class="project-card" data-reveal style={`--i:${i}`}>
           {m.image ? (
-            <div class="mockup">
+            <div class:list={["mockup", m.logo && "mockup-logo"]}>
               <Image src={m.image} alt={it.name} widths={[600, 1000]} sizes="(max-width: 1100px) 100vw, 40vw" />
             </div>
           ) : (
