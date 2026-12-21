@@ -25,9 +25,12 @@ if (slides && canvas) {
   stage.append(canvas);
 }
 
+// Read the canvas's parent (the hero, or the stage layer in the slideshow) before the shader starts: when WebGL is
+// unavailable initHeroShader removes the canvas, and the code below must still run without it.
+const layer = canvas?.parentElement ?? null;
 const shader = canvas ? initHeroShader(canvas, { animate: !reduceMotion }) : undefined;
 // Interactive particle layer: pointer-driven, so only with motion allowed and a fine pointer.
-if (canvas && canHover && !reduceMotion) initHeroParticles(canvas.parentElement as HTMLElement);
+if (layer && canHover && !reduceMotion) initHeroParticles(layer);
 
 if (slides) {
   initSlideshow({ shiftBackground: (value) => shader?.setOffset(value) });

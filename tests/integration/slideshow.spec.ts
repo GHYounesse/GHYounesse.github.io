@@ -86,6 +86,25 @@ test("typing in the contact form does not trigger slide navigation", async ({ pa
   await expect(page.locator("html")).toHaveAttribute("data-slide", "contact");
 });
 
+test("without WebGL the slideshow still runs, on the CSS gradient", async ({ page }) => {
+  // Simulate a browser that cannot create a WebGL context (hardware acceleration off, blocked GPU).
+  await page.addInitScript(() => {
+    const original = HTMLCanvasElement.prototype.getContext;
+    HTMLCanvasElement.prototype.getContext = function (this: HTMLCanvasElement, type: string, ...rest: unknown[]) {
+      return /webgl/i.test(type) ? null : Reflect.apply(original, this, [type, ...rest]);
+    } as typeof original;
+  });
+  const errors: string[] = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+
+  await open(page); // slides-live means the animation module loaded, so nothing threw on the missing context
+  await page.keyboard.press("ArrowRight");
+  await onSlide(page, "about");
+  await expect(page.locator(".hero-canvas")).toHaveCount(0);
+  await expect(page.locator("html")).toHaveCSS("background-image", /radial-gradient/);
+  expect(errors).toEqual([]);
+});
+
 test.describe("fallbacks", () => {
   test("a narrow window keeps the scrolling page", async ({ page }) => {
     await page.setViewportSize({ width: 900, height: 800 });
